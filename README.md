@@ -51,14 +51,6 @@ cd server
 npm install
 ```
 
-Create a `.env` file:  
-```env
-PORT=4000
-MONGO_URI=mongodb+srv://<username>:<password>@cluster0.example.mongodb.net/forever_fashion?retryWrites=true&w=majority
-JWT_SECRET=your_jwt_secret_here
-STRIPE_SECRET_KEY=your_stripe_secret_key_here
-```
-
 Start the server:  
 ```bash
 npm start
@@ -68,12 +60,6 @@ npm start
 ```bash
 cd frontend
 npm install
-```
-
-Create a `.env` file:  
-```env
-VITE_BACKEND_URL=http://localhost:4000
-VITE_STRIPE_PUBLIC_KEY=your_stripe_public_key_here
 ```
 
 Start the frontend:  
