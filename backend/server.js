@@ -11,7 +11,7 @@ import orderRouter from "./routes/orderRoute.js";
 // App Config
 const app = express();
 const port = process.env.PORT || 4000;
-connectDB();
+await connectDB();
 connectCloudinary();
 
 // Middleware
@@ -27,6 +27,10 @@ app.get("/", (req, res) => {
   res.send("API Working");
 });
 
-app.listen(port, () => {
-  console.log(`Server running on PORT: ${port}`);
-});
+if (process.env.VERCEL !== "1") {
+  app.listen(port, () => {
+    console.log(`Server running on PORT: ${port}`);
+  });
+}
+
+export default app;
