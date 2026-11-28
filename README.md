@@ -75,19 +75,4 @@ npm run dev
 ---
 
 ### **🤝 Contributing**  
-PRs are welcome! Open an **issue** first for major changes.  
-
----
-
-🙏 Acknowledgments
-This project was developed with the help of invaluable tutorials and resources:
-
-GreatStack Youtube Tutorial by Avinash Kr
-- [NodeJs Complete Course for Beginners 2025](https://youtu.be/yGl3f0xTl_0?si=awIQmbRdqVUh6As2)
-- [ExpressJs Full Course From Beginner to Pro 2025](https://youtu.be/fBzm9zja2Y8?si=gybWUDStQDpCLMTx)
-- [Complete Mern Authentication System with ...](https://youtu.be/7BTsepZ9xp8?si=Y70bszJ-aTHvb4J6)
-- [Create Full Stack E-Commerce Website Using MERN Stack project and Stripe Authentication](https://youtu.be/7E6um7NGmeE?si=rsEJPtjSJDI3_07b)
-
-
-
-**Happy Shopping!** 👕👗👶  
+PRs are welcome! Open an **issue** first for major changes.
